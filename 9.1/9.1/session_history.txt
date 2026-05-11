@@ -1,0 +1,5 @@
+MainInfo.bin
+New.txt
+MainInfo.txt
+MoscowFlyTime.txt
+autosave.txt
